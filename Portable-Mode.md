@@ -20,7 +20,7 @@ man.PortableModeArgEnabled = true;
 ### Make custom settings portable
 An application may have further settings not handled by MiniAppManager. To make these portable together with the manager, add the following attribute to every custom settings property:
 ```csharp
-[global::System.Configuration.SettingsProviderAttribute(typeof(Bluegrams.Application.SettingsProviders.VariableSettingsProvider))]
+[System.Configuration.SettingsProvider(typeof(Bluegrams.Application.SettingsProviders.VariableSettingsProvider))]
 ```
 This is equivalent to specifying `Bluegrams.Application.SettingsProviders.VariableSettingsProvider` in the 'Provider' field of a settings' properties in the settings designer of Visual Studio.
 
