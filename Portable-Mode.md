@@ -30,6 +30,6 @@ This is equivalent to specifying `Bluegrams.Application.VariableSettingsProvider
 
 ***
 
-## References
-* https://docs.microsoft.com/en-us/dotnet/framework/winforms/advanced/application-settings-overview
-* https://www.codeproject.com/Articles/20917/Creating-a-Custom-Settings-Provider
+## Links
+* [CodeProject article about portable settings](https://www.codeproject.com/Articles/1238550/Making-Application-Settings-Portable)
+* [Microsoft Docs about application settings](https://docs.microsoft.com/en-us/dotnet/framework/winforms/advanced/application-settings-overview)
